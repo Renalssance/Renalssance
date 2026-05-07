@@ -40,20 +40,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Renalssance&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" height="180em" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renalssance&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="180em" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github.com/Renalssance/Renalssance/blob/output/github-contribution-grid-snake.svg" />
-</div>
-
----
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Renalssance&label=Profile%20Views&color=0e75b6&style=flat" alt="访问量" />
